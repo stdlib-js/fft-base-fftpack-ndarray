@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -64,6 +64,18 @@
 
 <details>
 
+-   [`206ae07`](https://github.com/stdlib-js/stdlib/commit/206ae07508a6707fa2baa912d1b52a6665b59bde) - **docs:** update examples [(#17328)](https://github.com/stdlib-js/stdlib/pull/17328) _(by stdlib-bot)_
+-   [`5e2cdeb`](https://github.com/stdlib-js/stdlib/commit/5e2cdeb41e3c67a161fdb60578362d4e04dd3db9) - **docs:** update examples [(#17327)](https://github.com/stdlib-js/stdlib/pull/17327) _(by stdlib-bot)_
+-   [`a581875`](https://github.com/stdlib-js/stdlib/commit/a581875269bf3bfde333d7d2de5cd2f37d265603) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/sinqi` [(#17300)](https://github.com/stdlib-js/stdlib/pull/17300) _(by Philipp Burckhardt)_
+-   [`74e0a94`](https://github.com/stdlib-js/stdlib/commit/74e0a94aeafcaf582a93aaca2c41c30a06c5013a) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/cosqi` [(#17101)](https://github.com/stdlib-js/stdlib/pull/17101) _(by Philipp Burckhardt)_
+-   [`e43fb62`](https://github.com/stdlib-js/stdlib/commit/e43fb620f0aa5a79be49a63db36c41ae6ae67876) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float32/rfftf` [(#17100)](https://github.com/stdlib-js/stdlib/pull/17100) _(by Philipp Burckhardt)_
+-   [`09b6379`](https://github.com/stdlib-js/stdlib/commit/09b6379bf0a69151da3fe4757e08ee911dd4e1a1) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/rfftf` [(#17179)](https://github.com/stdlib-js/stdlib/pull/17179) _(by Philipp Burckhardt)_
+-   [`80ddbc2`](https://github.com/stdlib-js/stdlib/commit/80ddbc2b1c913065ccc825d27b49b5a1287b1f9a) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/rffti` [(#17180)](https://github.com/stdlib-js/stdlib/pull/17180) _(by Philipp Burckhardt)_
+-   [`3d56867`](https://github.com/stdlib-js/stdlib/commit/3d56867d6cb1f4f12a65db5b6c9e027e83633bfb) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/sinqi` [(#17231)](https://github.com/stdlib-js/stdlib/pull/17231) _(by Philipp Burckhardt)_
+-   [`2f30ec2`](https://github.com/stdlib-js/stdlib/commit/2f30ec20e2cc24a93851c226489580c39fe1c4ad) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/cffti` [(#17232)](https://github.com/stdlib-js/stdlib/pull/17232) _(by Philipp Burckhardt)_
+-   [`2a40573`](https://github.com/stdlib-js/stdlib/commit/2a4057373e7e6440dd07421aa9e3c06b5a6e4704) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/cosqi` [(#17252)](https://github.com/stdlib-js/stdlib/pull/17252) _(by Philipp Burckhardt)_
+-   [`1d08119`](https://github.com/stdlib-js/stdlib/commit/1d08119d6da709723cc97bd1b55f74e51129a36b) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rfftf` [(#17253)](https://github.com/stdlib-js/stdlib/pull/17253) _(by Philipp Burckhardt)_
+-   [`fad765a`](https://github.com/stdlib-js/stdlib/commit/fad765a38e13d0f10bbc122c974d60cce6d67289) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rffti` [(#17272)](https://github.com/stdlib-js/stdlib/pull/17272) _(by Philipp Burckhardt)_
 -   [`62f4966`](https://github.com/stdlib-js/stdlib/commit/62f49668bfba6400506faf29ed1c142ed9d78365) - **test:** read integer factors via `Uint32Array` view [(#16523)](https://github.com/stdlib-js/stdlib/pull/16523) _(by Philipp Burckhardt, Gunj Joshi)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`b148910`](https://github.com/stdlib-js/stdlib/commit/b1489107d073efb157547f41a2ea54406acae91a) - **feat:** add `fft/base/fftpack/ndarray/float64/sinqi` [(#14284)](https://github.com/stdlib-js/stdlib/pull/14284) _(by Gunj Joshi)_
